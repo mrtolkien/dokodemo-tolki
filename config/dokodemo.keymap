@@ -63,11 +63,12 @@
 
         // Held by the right middle finger (T): the left hand moves windows. The
         // letters are plain keys, so holding one never turns it into a modifier.
+        // Only the index next to the held key has two roles, here and in Summon.
         windows_layer {
             display-name = "Windows";
             bindings = <
             &kp Q      &kp C      &kp O      &kp P      &kp W          &kp J      &kp M      &kp D      &none      &kp Y
-            &kp A      &kp S      &kp E      &kp N      &kp F          &kp L      &kp RGUI   &trans     &kp I      &kp U
+            &kp A      &kp S      &kp E      &kp N      &kp F          &kp L      &wgr RGUI R &trans    &kp I      &kp U
             &kp Z      &kp X      &kp MINUS  &kp V      &kp B          &kp DOT    &kp H      &kp G      &kp COMMA  &kp K
                                              &trans     &trans         &wlt_space NAV_NUM_L 0  &wlt_tab SYM_L 0
             >;
@@ -78,7 +79,7 @@
             display-name = "Summon";
             bindings = <
             &kp Q      &kp C      &kp O      &kp P      &kp W          &kp J      &kp M      &kp D      &none      &kp Y
-            &kp A      &kp S      &trans     &kp LGUI   &kp F          &kp L      &kp R      &kp T      &kp I      &kp U
+            &kp A      &kp S      &trans     &wgl LGUI N &kp F         &kp L      &kp R      &kp T      &kp I      &kp U
             &kp Z      &kp X      &kp MINUS  &kp V      &kp B          &kp DOT    &kp H      &kp G      &kp COMMA  &kp K
                                              &trans     &trans         &wlt_space NAV_NUM_L 0  &wlt_tab SYM_L 0
             >;

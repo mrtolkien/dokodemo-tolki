@@ -62,6 +62,27 @@
             hold-trigger-on-release;
         };
 
+        // Index fingers inside the window layers: tap for the letter, so that one
+        // hand can do the whole chord, or hold for GUI. A key of the other hand
+        // decides for GUI as soon as it goes down: nobody types text here.
+        wgl: window_gui_left {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <280>;
+            bindings = <&kp>, <&kp>;
+            hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 30 31 32 33>;
+        };
+
+        wgr: window_gui_right {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <280>;
+            bindings = <&kp>, <&kp>;
+            hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 20 21 22 23 24 30 31 32 33>;
+        };
+
         // Space and Tab belong to Option alone (dictation, window switcher), so
         // Control is left out while they are down. With GUI they keep it.
         win_space_opt: window_space_option {

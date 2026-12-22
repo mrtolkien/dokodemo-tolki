@@ -109,7 +109,8 @@ layers:
   - N
   - F
   - L
-  - ◆
+  - t: R
+    h: ◆
   - type: held
   - I
   - U
@@ -149,7 +150,8 @@ layers:
   - A
   - S
   - type: held
-  - ◆
+  - t: N
+    h: ◆
   - F
   - L
   - R
