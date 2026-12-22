@@ -29,16 +29,17 @@ layers:
     right: û
     type: accent-output
   - t: A
+    h: ⌥
     right: à
     type: accent-output
   - t: S
-    h: ⌥
+    h: ⌃
     right: é
     type: accent-output
   - t: E
-    h: ⌃
+    h: $$window$$
     right: è
-    type: accent-output
+    type: accent-output trigger-window
   - t: N
     h: ◆
     right: ê
@@ -52,14 +53,15 @@ layers:
     right: )
     type: accent-output
   - t: T
-    h: ⌃
+    h: $$window$$
     right: î
-    type: accent-output
+    type: accent-output trigger-window
   - t: I
-    h: ⌥
+    h: ⌃
     right: ï
     type: accent-output
   - t: U
+    h: ⌥
     right: ù
     type: accent-output
   - t: Z
@@ -89,6 +91,92 @@ layers:
     type: accent-output special trigger-nav
   - t: ⇥
     h: '#'
+    type: special trigger-symbols
+  Windows:
+  - Q
+  - C
+  - O
+  - P
+  - W
+  - J
+  - M
+  - D
+  - ''
+  - Y
+  - A
+  - S
+  - E
+  - N
+  - F
+  - L
+  - ◆
+  - type: held
+  - I
+  - U
+  - Z
+  - X
+  - '-'
+  - V
+  - B
+  - .
+  - H
+  - G
+  - ','
+  - K
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ⎵
+    h: ⌖
+    s: ⌥
+    type: special trigger-nav
+  - t: ⇥
+    h: '#'
+    s: ⌥
+    type: special trigger-symbols
+  Summon:
+  - Q
+  - C
+  - O
+  - P
+  - W
+  - J
+  - M
+  - D
+  - ''
+  - Y
+  - A
+  - S
+  - type: held
+  - ◆
+  - F
+  - L
+  - R
+  - T
+  - I
+  - U
+  - Z
+  - X
+  - '-'
+  - V
+  - B
+  - .
+  - H
+  - G
+  - ','
+  - K
+  - t: ▽
+    type: trans
+  - t: ▽
+    type: trans
+  - t: ⎵
+    h: ⌖
+    s: ⌥
+    type: special trigger-nav
+  - t: ⇥
+    h: '#'
+    s: ⌥
     type: special trigger-symbols
   Symbols:
   - ^
@@ -129,7 +217,7 @@ layers:
     type: trans
   - type: held
   NavNum:
-  - ⌃W
+  - ◆W
   - t: ↖
     type: special
   - t: ↑
@@ -145,7 +233,7 @@ layers:
   - '8'
   - '9'
   - /
-  - ⌃A
+  - ◆A
   - t: ←
     type: special
   - t: ↓
@@ -159,11 +247,11 @@ layers:
   - '5'
   - '6'
   - '0'
-  - ⌃Z
-  - ⌃X
-  - ⌃C
-  - ⌃V
-  - ⌃Y
+  - ◆Z
+  - ◆X
+  - ◆C
+  - ◆V
+  - ◆⇧Z
   - ','
   - '1'
   - '2'
@@ -203,11 +291,11 @@ layers:
     h: ◆
     type: special
   - t: ♪×
-    h: ⌃
-  - t: Lock
-    h: ⌥
-  - t: Print
     h: ⇧
+  - t: Lock
+    h: ⌃
+  - t: Print
+    h: ⌥
   - F9
   - F10
   - F11
@@ -246,10 +334,12 @@ layers:
   - t: J
     h: ◆
   - t: K
-    h: ⌃
+    h: $$window$$
+    type: trigger-window
   - t: L
+    h: ⌃
+  - t: ;
     h: ⌥
-  - ;
   - Z
   - X
   - C

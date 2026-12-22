@@ -38,6 +38,8 @@ PRINT_STYLE = """
   }
   .key rect.hold-badge.nav-hold { fill: #edf6fc; stroke: #075b9c; }
   .key rect.hold-badge.symbol-hold { fill: #fff7e6; stroke: #8a5700; }
+  .key rect.hold-badge.window-hold { fill: #e8f7f4; stroke: #0b6b62; }
+  .windows { fill: #0b6b62; color: #0b6b62; }
   .base-hold { fill: #172033; }
   .subtitle, .legend-help, .legend-name, .layer-hold-source,
   .caps-key-help, .combo-help, .gaming-copy { fill: #465166; }
@@ -97,6 +99,7 @@ HOLD_LABELS = {
     "⌖": "⌖",
     "#": "#",
     "sticky": "⇧•",
+    "$$window$$": "",
 }
 
 SHORT_LABELS = {
@@ -250,6 +253,8 @@ def draw_key(
         badge_class = "hold-badge"
         if base_hold == "⌖":
             badge_class += " nav-hold"
+        elif base_hold == "$$window$$":
+            badge_class += " window-hold"
         elif base_hold == "#":
             badge_class += " symbol-hold"
         out.append(
@@ -258,6 +263,10 @@ def draw_key(
         if base_hold == "⌖":
             out.append(
                 '<use href="#navpad" x="-10" y="11" width="20" height="20" class="navnum"/>'
+            )
+        elif base_hold == "$$window$$":
+            out.append(
+                '<use href="#window" x="-11" y="9.5" width="22" height="22" class="windows"/>'
             )
         else:
             hold_class = "base-hold ctrl-hold" if base_hold == "⌃" else "base-hold"
@@ -406,11 +415,14 @@ def mock_key(center_x: float, center_y: float) -> str:
 <g class="legend-layers">
 <line x1="-112" y1="185" x2="112" y2="185" class="legend-divider"/>
 {svg_text(0, 199, "MAINTENIR POUR LES COUCHES", "legend-section-title", size=8.8)}
-{svg_text(-59, 219, "#", "symbols layer-source-trigger", size=14)}
-<use href="#navpad" x="51.5" y="211.5" width="15" height="15" class="navnum layer-hold-icon"/>
-{svg_text(-59, 238, "→ SYMBOLES", "layer-destination symbols", size=12)}
-{svg_text(59, 238, "→ NAVNUM", "layer-destination navnum", size=12.5)}
+{svg_text(-92, 219, "#", "symbols layer-source-trigger", size=14)}
+<use href="#navpad" x="-7.5" y="211.5" width="15" height="15" class="navnum layer-hold-icon"/>
+<use href="#window" x="84" y="211" width="16" height="16" class="windows layer-hold-icon"/>
+{svg_text(-92, 238, "SYMBOLES", "layer-destination symbols", size=11.5)}
+{svg_text(0, 238, "NAVNUM", "layer-destination navnum", size=11.5)}
+{svg_text(92, 238, "FENÊTRES", "layer-destination windows", size=11.5)}
 <text x="0" y="260" class="layer-hold-source fn-hold-line" text-anchor="middle" font-size="10.5"><tspan>2 POUCES INTÉRIEURS →</tspan><tspan dx="4" class="fn-destination">FN</tspan></text>
+{svg_text(0, 280, "fenêtres = ⌃⌥ + touche  ·  avec l’index : + ◆", "legend-help", size=10.5)}
 </g>
 </g>"""
 
@@ -538,6 +550,7 @@ def main() -> None:
   <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity=".28"/></filter>
   <symbol id="bluetooth" viewBox="0 0 256 512"><path fill="currentColor" d="M164.9 260L257.5 156.7 111.6 0 111.6 206.3 25.4 120.2-6 151.6 102.1 260-6 368.4 25.4 399.8 111.6 313.7 114.3 512 262.8 363.4 164.9 260zm40.9-103-50 50-.3-100.3 50.3 50.3zm-50 156 50 50-50.3 50.3.3-100.3z"/></symbol>
   <symbol id="navpad" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5 7.5 7h9L12 1.5ZM12 22.5 16.5 17h-9l4.5 5.5ZM1.5 12 7 16.5v-9L1.5 12ZM22.5 12 17 7.5v9l5.5-4.5Z"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/></symbol>
+  <symbol id="window" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 5h18v14H3ZM3 9.5h18M12 9.5V19"/></symbol>
   <symbol id="gamepad" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 8h8a5 5 0 0 1 4.7 3.3l1.1 3.1a3 3 0 0 1-5.2 2.8L15 15H9l-1.6 2.2a3 3 0 0 1-5.2-2.8l1.1-3.1A5 5 0 0 1 8 8Z M7 11v4 M5 13h4 M16.5 11.5h.01 M18.5 13.5h.01"/></symbol>
   <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M12 20V5M6.5 10.5 12 5l5.5 5.5"/></symbol>
   <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 4v15m-5.5-5.5L12 19l5.5-5.5"/></symbol>
@@ -584,6 +597,8 @@ def main() -> None:
   .key rect.hold-badge, .mock-key rect.hold-badge {{ fill: #111827; stroke: #94a3b8; stroke-width: 1.7; }}
   .key rect.hold-badge.nav-hold {{ stroke: #60a5fa; }}
   .key rect.hold-badge.symbol-hold {{ stroke: #fbbf24; }}
+  .key rect.hold-badge.window-hold {{ stroke: #2dd4bf; }}
+  .windows {{ fill: #2dd4bf; color: #2dd4bf; font-weight: 750; }}
   .base-hold {{ fill: #e2e8f0; font-weight: 750; letter-spacing: -.25px; }}
   .ctrl-hold {{ font-family: system-ui,sans-serif; }}
   .symbols {{ fill: #fbbf24; color: #fbbf24; font-weight: 700; }}

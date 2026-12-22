@@ -9,12 +9,17 @@ d'origine.
 
 Points principaux :
 
-- modificateurs bilatéraux sur la rangée de repos, dans l'ordre Alt, Ctrl, GUI ;
+- modificateurs bilatéraux sur la rangée de repos, dans l'ordre Alt, Ctrl,
+  fenêtres, GUI, de l'auriculaire à l'index ;
+- couche de fenêtres sous le majeur (E ou T) : elle maintient Ctrl + Alt et rend
+  toutes les lettres simples, sans double fonction. L'index y ajoute GUI pour
+  l'action secondaire. Tab et Espace n'y gardent que Alt ;
 - ponctuation Ergo‑L adaptée avec Shift et couche de touche morte unique pour
   les lettres accentuées ;
 - Shift persistant et touches de pouce Retour arrière/Espace donnant accès à
   NavNum ;
-- couche commune pour la navigation et le pavé numérique ;
+- couche commune pour la navigation et le pavé numérique, avec les raccourcis
+  d'édition de macOS (Cmd) ;
 - couches Symboles et Fn/Médias inspirées de Selenium ;
 - combos pour Caps Word, Échap et Entrée ;
 - couche de jeu QWERTY activable, avec une touche Espace dédiée au pouce
@@ -25,6 +30,13 @@ Points principaux :
 [PDF A4 portrait prêt à imprimer et à plier](keymap-drawer/keymap-compact-print.pdf).
 Une [version PNG sur fond blanc](keymap-drawer/keymap-compact-print.png) est
 également disponible pour le partage.
+
+## Couche de fenêtres
+
+La couche utilise un petit comportement ZMK propre à ce dépôt,
+`zmk,behavior-layer-mods` (`src/behaviors/`), qui active une couche et maintient
+des modificateurs en même temps. Le gestionnaire de fenêtres écoute donc
+Ctrl + Alt + touche, et Ctrl + Alt + GUI + touche pour l'action secondaire.
 
 ## Disposition détaillée
 

@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: MIT
+
+description: Momentary layer that also holds modifiers
+
+compatible: "zmk,behavior-layer-mods"
+
+include: one_param.yaml
+
+properties:
+  modifiers:
+    type: int
+    required: true
+    description: Modifier key held with the layer, for example <LC(LALT)>

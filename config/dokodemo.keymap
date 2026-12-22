@@ -7,10 +7,14 @@
 
 #define BASE_L 0
 #define ODK_L 1
-#define SYM_L 2
-#define NAV_NUM_L 3
-#define FN_L 4
-#define GAMING_L 5
+#define GAMING_L 2
+// The window layers sit above the letters and below the thumb layers, so that
+// digits, arrows and symbols still work with them.
+#define WINDOWS_L 3
+#define SUMMON_L 4
+#define SYM_L 5
+#define NAV_NUM_L 6
+#define FN_L 7
 
 #include "includes/behaviors.dtsi"
 #include "includes/macros.dtsi"
@@ -25,7 +29,7 @@
         //╭──────────┬──────────┬──────────┬──────────┬──────────╮   ╭──────────┬──────────┬──────────┬──────────┬──────────╮
             &kp Q      &kp C      &kp O      &kp P      &kp W          &kp J      &kp M      &kp D      &odkexc    &kp Y
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
-            &kp A      &hml LALT S &hml LCTRL E &hml LGUI N &kp F     &kp L      &hmr RGUI R &hmr RCTRL T &hmr LALT I &kp U
+            &hml LALT A &hml LCTRL S &wml SUMMON_L E &hml LGUI N &kp F     &kp L      &hmr RGUI R &wmr WINDOWS_L T &hmr RCTRL I &hmr LALT U
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
             &kp Z      &kp X      &dashion   &kp V      &kp B          &pecol     &kp H      &kp G      &comacol   &kp K
         //╰──────────┴──────────┴──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┴──────────┴──────────╯
@@ -44,6 +48,42 @@
             >;
         };
 
+        // QWERTY gaming layer: no hold-taps on the left hand, where movement
+        // keys and the dedicated Shift/Space thumbs need immediate presses.
+        // Right-hand home-row mods keep every modifier available.
+        gaming_layer {
+            display-name = "Gaming";
+            bindings = <
+            &kp Q      &kp W      &kp E      &kp R      &kp T          &kp Y      &kp U      &kp I      &kp O      &kp P
+            &kp A      &kp S      &kp D      &kp F      &kp G          &kp H      &hmr RGUI J &wmr WINDOWS_L K &hmr RCTRL L &hmr LALT SEMI
+            &kp Z      &kp X      &kp C      &kp V      &kp B          &kp N      &kp M      &kp COMMA  &kp DOT    &kp FSLH
+                                         &kp LSHFT  &kp SPACE            &lt NAV_NUM_L BSPC  &lt SYM_L TAB
+            >;
+        };
+
+        // Held by the right middle finger (T): the left hand moves windows. The
+        // letters are plain keys, so holding one never turns it into a modifier.
+        windows_layer {
+            display-name = "Windows";
+            bindings = <
+            &kp Q      &kp C      &kp O      &kp P      &kp W          &kp J      &kp M      &kp D      &none      &kp Y
+            &kp A      &kp S      &kp E      &kp N      &kp F          &kp L      &kp RGUI   &trans     &kp I      &kp U
+            &kp Z      &kp X      &kp MINUS  &kp V      &kp B          &kp DOT    &kp H      &kp G      &kp COMMA  &kp K
+                                             &trans     &trans         &wlt_space NAV_NUM_L 0  &wlt_tab SYM_L 0
+            >;
+        };
+
+        // Held by the left middle finger (E): the right hand summons things.
+        summon_layer {
+            display-name = "Summon";
+            bindings = <
+            &kp Q      &kp C      &kp O      &kp P      &kp W          &kp J      &kp M      &kp D      &none      &kp Y
+            &kp A      &kp S      &trans     &kp LGUI   &kp F          &kp L      &kp R      &kp T      &kp I      &kp U
+            &kp Z      &kp X      &kp MINUS  &kp V      &kp B          &kp DOT    &kp H      &kp G      &kp COMMA  &kp K
+                                             &trans     &trans         &wlt_space NAV_NUM_L 0  &wlt_tab SYM_L 0
+            >;
+        };
+
         symbols_layer {
             display-name = "Symbols";
             bindings = <
@@ -57,9 +97,9 @@
         nav_num_layer {
             display-name = "NavNum";
             bindings = <
-            &kp LC(W)  &kp HOME   &kp UP     &kp END    &kp PG_UP      &tog NAV_NUM_L  &kp N7     &kp N8     &kp N9     &kp FSLH
-            &kp LC(A)  &kp LEFT   &kp DOWN   &kp RIGHT  &kp PG_DN      &kp MINUS        &kp N4     &kp N5     &kp N6     &kp N0
-            &kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LC(Y)      &kp COMMA        &kp N1     &kp N2     &kp N3     &kp DOT
+            &kp LG(W)  &kp HOME   &kp UP     &kp END    &kp PG_UP      &tog NAV_NUM_L  &kp N7     &kp N8     &kp N9     &kp FSLH
+            &kp LG(A)  &kp LEFT   &kp DOWN   &kp RIGHT  &kp PG_DN      &kp MINUS        &kp N4     &kp N5     &kp N6     &kp N0
+            &kp LG(Z)  &kp LG(X)  &kp LG(C)  &kp LG(V)  &kp LG(LS(Z))  &kp COMMA        &kp N1     &kp N2     &kp N3     &kp DOT
                                              &trans     &sc FN_L DEL       &sc FN_L LA(LG(LS(LC(SPACE))))  &trans
             >;
         };
@@ -68,22 +108,9 @@
             display-name = "Fn";
             bindings = <
             &kp F1     &kp F2     &kp F3     &kp F4     &kp F13        &bt BT_SEL 2  &kp C_NEXT   &kp C_VOL_UP  &kp C_BRI_UP  &kp SLCK
-            &kp F5     &kp F6     &kp F7     &kp F8     &kp F14        &bt_sel1_clr  &fnhrm LGUI C_PP  &fnhrm LCTRL C_MUTE  &fnhrm LALT C_AL_LOCK  &fnhrm LSHIFT PSCRN
+            &kp F5     &kp F6     &kp F7     &kp F8     &kp F14        &bt_sel1_clr  &fnhrm LGUI C_PP  &fnhrm LSHIFT C_MUTE  &fnhrm LCTRL C_AL_LOCK  &fnhrm LALT PSCRN
             &kp F9     &kp F10    &kp F11    &kp F12    &kp F15        &bt BT_SEL 0  &kp C_PREV   &kp C_VOL_DN  &kp C_BRI_DN  &kp INS
                                              &trans     &bootloader        &sys_reset     &studio_unlock
-            >;
-        };
-
-        // QWERTY gaming layer: no hold-taps on the left hand, where movement
-        // keys and the dedicated Shift/Space thumbs need immediate presses.
-        // Right-hand home-row mods keep every modifier available.
-        gaming_layer {
-            display-name = "Gaming";
-            bindings = <
-            &kp Q      &kp W      &kp E      &kp R      &kp T          &kp Y      &kp U      &kp I      &kp O      &kp P
-            &kp A      &kp S      &kp D      &kp F      &kp G          &kp H      &hmr RGUI J &hmr RCTRL K &hmr LALT L &kp SEMI
-            &kp Z      &kp X      &kp C      &kp V      &kp B          &kp N      &kp M      &kp COMMA  &kp DOT    &kp FSLH
-                                         &kp LSHFT  &kp SPACE            &lt NAV_NUM_L BSPC  &lt SYM_L TAB
             >;
         };
     };

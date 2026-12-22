@@ -12,13 +12,14 @@ LEGEND_HEIGHT = 49
 LEGEND = """<g class="keymap-legend">
 <rect x="20" y="3" width="692" height="41" rx="6" fill="#f6f8fa" stroke="#c9cccf"/>
 <text x="30" y="17" style="font-size:11px;text-anchor:start">⌃ Ctrl · ⌥ Alt · ◆ GUI · <tspan style="fill:#9333ea;font-weight:bold">purple top = Shift output</tspan> · <tspan style="fill:#e11d48;font-weight:bold">red right = ODK output</tspan> · bottom = hold</text>
-<text x="30" y="35" style="font-size:11px;text-anchor:start"><tspan style="fill:#2563eb;font-weight:bold">⌖ NavNum</tspan> · <tspan style="fill:#d97706;font-weight:bold"># Symbols</tspan> · <tspan style="fill:#15803d;font-weight:bold">fn Fn</tspan> · <tspan style="fill:#7c3aed;font-weight:bold">Gaming</tspan> · both inner thumbs = Fn</text>
+<text x="30" y="35" style="font-size:11px;text-anchor:start"><tspan style="fill:#2563eb;font-weight:bold">⌖ NavNum</tspan> · <tspan style="fill:#d97706;font-weight:bold"># Symbols</tspan> · <tspan style="fill:#15803d;font-weight:bold">fn Fn</tspan> · <tspan style="fill:#7c3aed;font-weight:bold">Gaming</tspan> · <tspan style="fill:#0f766e;font-weight:bold">Windows / Summon = ⌃⌥ held</tspan> · both inner thumbs = Fn</text>
 </g>"""
 
 TRIGGER_TYPES = {
     "⌖": "trigger-nav",
     "#": "trigger-symbols",
     "fn": "trigger-fn",
+    "$$window$$": "trigger-window",
 }
 
 SPECIAL_TAPS = {
@@ -45,6 +46,11 @@ def format_yaml(path: Path) -> None:
     nav_num = layers.get("NavNum")
     if nav_num and isinstance(nav_num[5], dict):
         nav_num[5] = {"t": "⌖", "h": "lock", "type": "trigger-nav nav-lock"}
+
+    # The parser does not know that &win holds a layer, so mark its key here.
+    for name, position in (("Windows", 17), ("Summon", 12)):
+        if name in layers:
+            layers[name][position] = {"type": "held"}
 
     # Fold the one-shot accent layer into Base as purple shifted labels. This
     # keeps the diagram compact while showing every One Dead Key output at the
@@ -87,7 +93,7 @@ def format_yaml(path: Path) -> None:
                 add_type(key, trigger_type)
 
     ordered_layers = {}
-    for name in ("Base", "Symbols", "NavNum", "Fn", "Gaming"):
+    for name in ("Base", "Windows", "Summon", "Symbols", "NavNum", "Fn", "Gaming"):
         if name in layers:
             ordered_layers[name] = layers[name]
     keymap["layers"] = ordered_layers
@@ -103,7 +109,7 @@ def format_svg(path: Path) -> None:
 
     # keymap-drawer wraps custom SVGs in another <svg>; converting each custom
     # definition to a symbol makes <use> render consistently everywhere.
-    for glyph in ("bluetooth", "gamepad"):
+    for glyph in ("bluetooth", "gamepad", "window"):
         svg = re.sub(
             rf'<svg id="{glyph}">\s*<svg viewBox="([^"]+)">(.*?)</svg>\s*</svg>',
             rf'<symbol id="{glyph}" viewBox="\1">\2</symbol>',

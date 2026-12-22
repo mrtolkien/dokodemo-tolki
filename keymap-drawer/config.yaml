@@ -57,6 +57,12 @@ draw_config:
     .key.trigger-fn rect.key {
       fill: #dcfce7; stroke: #15803d; stroke-width: 2;
     }
+    .layer-Windows > text.label, .layer-Summon > text.label { fill: #0f766e; }
+    .layer-Windows rect.key, .layer-Summon rect.key { stroke: #5eead4; }
+    .layer-Windows .held rect.key, .layer-Summon .held rect.key,
+    .key.trigger-window rect.key { fill: #ccfbf1; stroke: #0f766e; stroke-width: 2; }
+    .key.trigger-window use.window { color: #0f766e; }
+
     .combo.trigger-gaming rect.combo {
       fill: #ede9fe; stroke: #7c3aed; stroke-width: 2;
     }
@@ -90,6 +96,10 @@ draw_config:
       <svg viewBox="0 0 256 512">
         <path d="M164.9 260L257.5 156.7 111.6 0 111.6 206.3 25.4 120.2-6 151.6 102.1 260-6 368.4 25.4 399.8 111.6 313.7 114.3 512 262.8 363.4 164.9 260zm40.9-103-50 50-.3-100.3 50.3 50.3zm-50 156 50 50-50.3 50.3.3-100.3z"/>
       </svg>
+    window: |
+      <svg viewBox="0 0 24 24">
+        <path style="fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round" d="M3 5h18v14H3ZM3 9.5h18M12 9.5V19"/>
+      </svg>
     gamepad: |
       <svg viewBox="0 0 24 24">
         <path style="fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round" d="M8 8h8a5 5 0 0 1 4.7 3.3l1.1 3.1a3 3 0 0 1-5.2 2.8L15 15H9l-1.6 2.2a3 3 0 0 1-5.2-2.8l1.1-3.1A5 5 0 0 1 8 8Z M7 11v4 M5 13h4 M16.5 11.5h.01 M18.5 13.5h.01"/>
@@ -104,9 +114,15 @@ parse_config:
     "&bt BT_SEL 0": {t: "$$bluetooth$$", h: "0"}
     "&bt BT_SEL 2": {t: "$$bluetooth$$", h: "2"}
     "&fnhrm LGUI C_PP": {t: "⏯", h: "◆"}
-    "&fnhrm LCTRL C_MUTE": {t: "♪×", h: "⌃"}
-    "&fnhrm LALT C_AL_LOCK": {t: "Lock", h: "⌥"}
-    "&fnhrm LSHIFT PSCRN": {t: "Print", h: "⇧"}
+    "&fnhrm LSHIFT C_MUTE": {t: "♪×", h: "⇧"}
+    "&fnhrm LCTRL C_AL_LOCK": {t: "Lock", h: "⌃"}
+    "&fnhrm LALT PSCRN": {t: "Print", h: "⌥"}
+    # The hold is a layer with Control + Option, see window_layer in behaviors.dtsi.
+    "&wml 4 E": {t: "E", h: "$$window$$"}
+    "&wmr 3 T": {t: "T", h: "$$window$$"}
+    "&wmr 3 K": {t: "K", h: "$$window$$"}
+    "&wlt_space 6 0": {t: "⎵", h: "⌖", s: "⌥"}
+    "&wlt_tab 5 0": {t: "⇥", h: "#", s: "⌥"}
     "&caps_word": "Caps Word"
     "&euro": €
     "&a_circ": â
