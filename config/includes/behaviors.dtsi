@@ -28,7 +28,7 @@
             hold-trigger-on-release;
         };
 
-        // Window layers: hold the pinky for a layer of plain keys, with
+        // Window layers: hold the ring finger for a layer of plain keys, with
         // Control + Option held too. The other keys, the thumb layers and the
         // Enter combo then send the chords of the window manager. The index
         // finger adds GUI for the second action, as it does on the base layer.

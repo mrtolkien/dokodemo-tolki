@@ -29,7 +29,7 @@
         //╭──────────┬──────────┬──────────┬──────────┬──────────╮   ╭──────────┬──────────┬──────────┬──────────┬──────────╮
             &kp Q      &kp C      &kp O      &kp P      &kp W          &kp J      &kp M      &kp D      &odkexc    &kp Y
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
-            &wml SUMMON_L A &hml LALT S &hml LCTRL E &hml LGUI N &kp F     &kp L      &hmr RGUI R &hmr RCTRL T &hmr LALT I &wmr WINDOWS_L U
+            &hml LALT A &wml SUMMON_L S &hml LCTRL E &hml LGUI N &kp F     &kp L      &hmr RGUI R &hmr RCTRL T &wmr WINDOWS_L I &hmr LALT U
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
             &kp Z      &kp X      &dashion   &kp V      &kp B          &pecol     &kp H      &kp G      &comacol   &kp K
         //╰──────────┴──────────┴──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┴──────────┴──────────╯
@@ -55,31 +55,31 @@
             display-name = "Gaming";
             bindings = <
             &kp Q      &kp W      &kp E      &kp R      &kp T          &kp Y      &kp U      &kp I      &kp O      &kp P
-            &kp A      &kp S      &kp D      &kp F      &kp G          &kp H      &hmr RGUI J &hmr RCTRL K &hmr LALT L &wmr WINDOWS_L SEMI
+            &kp A      &kp S      &kp D      &kp F      &kp G          &kp H      &hmr RGUI J &hmr RCTRL K &wmr WINDOWS_L L &hmr LALT SEMI
             &kp Z      &kp X      &kp C      &kp V      &kp B          &kp N      &kp M      &kp COMMA  &kp DOT    &kp FSLH
                                          &kp LSHFT  &kp SPACE            &lt NAV_NUM_L BSPC  &lt SYM_L TAB
             >;
         };
 
-        // Held by the right pinky (U): the left hand moves windows. The
+        // Held by the right ring finger (I): the left hand moves windows. The
         // letters are plain keys, so holding one never turns it into a modifier.
         // Only the index of the holding hand has two roles, here and in Summon.
         windows_layer {
             display-name = "Windows";
             bindings = <
             &kp Q      &kp C      &kp O      &kp P      &kp W          &kp J      &kp M      &kp D      &none      &kp Y
-            &kp A      &kp S      &kp E      &kp N      &kp F          &kp L      &wgr RGUI R &kp T     &kp I      &trans
+            &kp A      &kp S      &kp E      &kp N      &kp F          &kp L      &wgr RGUI R &kp T     &trans     &kp U
             &kp Z      &kp X      &kp MINUS  &kp V      &kp B          &kp DOT    &kp H      &kp G      &kp COMMA  &kp K
                                              &trans     &trans         &wlt_space NAV_NUM_L 0  &wlt_tab SYM_L 0
             >;
         };
 
-        // Held by the left pinky (A): the right hand summons things.
+        // Held by the left ring finger (S): the right hand summons things.
         summon_layer {
             display-name = "Summon";
             bindings = <
             &kp Q      &kp C      &kp O      &kp P      &kp W          &kp J      &kp M      &kp D      &none      &kp Y
-            &trans     &kp S      &kp E      &wgl LGUI N &kp F         &kp L      &kp R      &kp T      &kp I      &kp U
+            &kp A      &trans     &kp E      &wgl LGUI N &kp F         &kp L      &kp R      &kp T      &kp I      &kp U
             &kp Z      &kp X      &kp MINUS  &kp V      &kp B          &kp DOT    &kp H      &kp G      &kp COMMA  &kp K
                                              &trans     &trans         &wlt_space NAV_NUM_L 0  &wlt_tab SYM_L 0
             >;
@@ -109,7 +109,7 @@
             display-name = "Fn";
             bindings = <
             &kp F1     &kp F2     &kp F3     &kp F4     &kp F13        &bt BT_SEL 2  &kp C_NEXT   &kp C_VOL_UP  &kp C_BRI_UP  &kp SLCK
-            &kp F5     &kp F6     &kp F7     &kp F8     &kp F14        &bt_sel1_clr  &fnhrm LGUI C_PP  &fnhrm LCTRL C_MUTE  &fnhrm LALT C_AL_LOCK  &fnhrm LSHIFT PSCRN
+            &kp F5     &kp F6     &kp F7     &kp F8     &kp F14        &bt_sel1_clr  &fnhrm LGUI C_PP  &fnhrm LCTRL C_MUTE  &fnhrm LSHIFT C_AL_LOCK  &fnhrm LALT PSCRN
             &kp F9     &kp F10    &kp F11    &kp F12    &kp F15        &bt BT_SEL 0  &kp C_PREV   &kp C_VOL_DN  &kp C_BRI_DN  &kp INS
                                              &trans     &bootloader        &sys_reset     &studio_unlock
             >;

@@ -9,9 +9,9 @@ d'origine.
 
 Points principaux :
 
-- modificateurs bilatéraux sur la rangée de repos, dans l'ordre fenêtres,
-  Alt, Ctrl, GUI, de l'auriculaire à l'index ;
-- couche de fenêtres sous l'auriculaire (A ou U) : elle maintient Ctrl + Alt et rend
+- modificateurs bilatéraux sur la rangée de repos, dans l'ordre Alt,
+  fenêtres, Ctrl, GUI, de l'auriculaire à l'index ;
+- couche de fenêtres sous l'annulaire (S ou I) : elle maintient Ctrl + Alt et rend
   toutes les lettres simples, sans double fonction. L'index y ajoute GUI pour
   l'action secondaire, ou tape sa lettre (R ou N) en frappe brève. Tab et Espace n'y gardent que Alt ;
 - ponctuation Ergo‑L adaptée avec Shift et couche de touche morte unique pour

@@ -115,12 +115,12 @@ parse_config:
     "&bt BT_SEL 2": {t: "$$bluetooth$$", h: "2"}
     "&fnhrm LGUI C_PP": {t: "⏯", h: "◆"}
     "&fnhrm LCTRL C_MUTE": {t: "♪×", h: "⌃"}
-    "&fnhrm LALT C_AL_LOCK": {t: "Lock", h: "⌥"}
-    "&fnhrm LSHIFT PSCRN": {t: "Print", h: "⇧"}
+    "&fnhrm LSHIFT C_AL_LOCK": {t: "Lock", h: "⇧"}
+    "&fnhrm LALT PSCRN": {t: "Print", h: "⌥"}
     # The hold is a layer with Control + Option, see window_layer in behaviors.dtsi.
-    "&wml 4 A": {t: "A", h: "$$window$$"}
-    "&wmr 3 U": {t: "U", h: "$$window$$"}
-    "&wmr 3 SEMI": {t: ";", h: "$$window$$"}
+    "&wml 4 S": {t: "S", h: "$$window$$"}
+    "&wmr 3 I": {t: "I", h: "$$window$$"}
+    "&wmr 3 L": {t: "L", h: "$$window$$"}
     "&wlt_space 6 0": {t: "⎵", h: "⌖", s: "⌥"}
     "&wlt_tab 5 0": {t: "⇥", h: "#", s: "⌥"}
     "&caps_word": "Caps Word"
