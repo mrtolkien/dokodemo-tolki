@@ -29,13 +29,13 @@ layers:
     right: û
     type: accent-output
   - t: A
-    h: $$window$$
-    right: à
-    type: accent-output trigger-window
-  - t: S
     h: ⌥
-    right: é
+    right: à
     type: accent-output
+  - t: S
+    h: $$window$$
+    right: é
+    type: accent-output trigger-window
   - t: E
     h: ⌃
     right: è
@@ -57,13 +57,13 @@ layers:
     right: î
     type: accent-output
   - t: I
-    h: ⌥
-    right: ï
-    type: accent-output
-  - t: U
     h: $$window$$
-    right: ù
+    right: ï
     type: accent-output trigger-window
+  - t: U
+    h: ⌥
+    right: ù
+    type: accent-output
   - t: Z
     right: æ
     type: accent-output
@@ -112,8 +112,8 @@ layers:
   - t: R
     h: ◆
   - T
-  - I
   - type: held
+  - U
   - Z
   - X
   - '-'
@@ -147,8 +147,8 @@ layers:
   - D
   - ''
   - Y
+  - A
   - type: held
-  - S
   - E
   - t: N
     h: ◆
@@ -295,9 +295,9 @@ layers:
   - t: ♪×
     h: ⌃
   - t: Lock
-    h: ⌥
-  - t: Print
     h: ⇧
+  - t: Print
+    h: ⌥
   - F9
   - F10
   - F11
@@ -338,10 +338,10 @@ layers:
   - t: K
     h: ⌃
   - t: L
-    h: ⌥
-  - t: ;
     h: $$window$$
     type: trigger-window
+  - t: ;
+    h: ⌥
   - Z
   - X
   - C
