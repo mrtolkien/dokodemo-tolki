@@ -30,12 +30,24 @@
 
         // Window layers: hold the ring finger for a layer of plain keys, with
         // Control + Option held too. The other keys, the thumb layers and the
-        // Enter combo then send the chords of the window manager. The index
-        // finger adds GUI for the second action, as it does on the base layer.
-        win: window_layer {
+        // Enter combo then send the chords of the window manager. The middle or
+        // the index finger adds GUI for the second action. When the middle finger
+        // lands first it holds Control from the base layer, so the window layer
+        // adds the GUI itself for as long as that Control is held.
+        winl: window_layer_left {
             compatible = "zmk,behavior-layer-mods";
             #binding-cells = <1>;
             modifiers = <LC(LALT)>;
+            partner = <LCTRL>;
+            partner-modifiers = <LGUI>;
+        };
+
+        winr: window_layer_right {
+            compatible = "zmk,behavior-layer-mods";
+            #binding-cells = <1>;
+            modifiers = <LC(LALT)>;
+            partner = <RCTRL>;
+            partner-modifiers = <RGUI>;
         };
 
         wml: window_mod_left {
@@ -45,7 +57,7 @@
             require-prior-idle-ms = <170>;
             tapping-term-ms = <280>;
             quick-tap-ms = <175>;
-            bindings = <&win>, <&kp>;
+            bindings = <&winl>, <&kp>;
             hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 30 31 32 33>;
             hold-trigger-on-release;
         };
@@ -57,14 +69,14 @@
             require-prior-idle-ms = <170>;
             tapping-term-ms = <280>;
             quick-tap-ms = <175>;
-            bindings = <&win>, <&kp>;
+            bindings = <&winr>, <&kp>;
             hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 20 21 22 23 24 30 31 32 33>;
             hold-trigger-on-release;
         };
 
-        // Index fingers inside the window layers: tap for the letter, so that one
-        // hand can do the whole chord, or hold for GUI. A key of the other hand
-        // decides for GUI as soon as it goes down: nobody types text here.
+        // Middle and index fingers inside the window layers: tap for the letter, so
+        // that one hand can do the whole chord, or hold for GUI. A key of the other
+        // hand decides for GUI as soon as it goes down: nobody types text here.
         wgl: window_gui_left {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;

@@ -63,12 +63,13 @@
 
         // Held by the right ring finger (I): the left hand moves windows. The
         // letters are plain keys, so holding one never turns it into a modifier.
-        // Only the index of the holding hand has two roles, here and in Summon.
+        // Only the middle and index fingers of the holding hand have two roles, here
+        // and in Summon: tapped for the letter, held for GUI.
         windows_layer {
             display-name = "Windows";
             bindings = <
             &kp Q      &kp C      &kp O      &kp P      &kp W          &kp J      &kp M      &kp D      &none      &kp Y
-            &kp A      &kp S      &kp E      &kp N      &kp F          &kp L      &wgr RGUI R &kp T     &trans     &kp U
+            &kp A      &kp S      &kp E      &kp N      &kp F          &kp L      &wgr RGUI R &wgr RGUI T &trans     &kp U
             &kp Z      &kp X      &kp MINUS  &kp V      &kp B          &kp DOT    &kp H      &kp G      &kp COMMA  &kp K
                                              &trans     &trans         &wlt_space NAV_NUM_L 0  &wlt_tab SYM_L 0
             >;
@@ -79,7 +80,7 @@
             display-name = "Summon";
             bindings = <
             &kp Q      &kp C      &kp O      &kp P      &kp W          &kp J      &kp M      &kp D      &none      &kp Y
-            &kp A      &trans     &kp E      &wgl LGUI N &kp F         &kp L      &kp R      &kp T      &kp I      &kp U
+            &kp A      &trans     &wgl LGUI E &wgl LGUI N &kp F         &kp L      &kp R      &kp T      &kp I      &kp U
             &kp Z      &kp X      &kp MINUS  &kp V      &kp B          &kp DOT    &kp H      &kp G      &kp COMMA  &kp K
                                              &trans     &trans         &wlt_space NAV_NUM_L 0  &wlt_tab SYM_L 0
             >;

@@ -47,7 +47,7 @@ def format_yaml(path: Path) -> None:
     if nav_num and isinstance(nav_num[5], dict):
         nav_num[5] = {"t": "⌖", "h": "lock", "type": "trigger-nav nav-lock"}
 
-    # The parser does not know that &win holds a layer, so mark its key here.
+    # The parser does not know that &winl and &winr hold a layer, so mark its key here.
     for name, position in (("Windows", 18), ("Summon", 11)):
         if name in layers:
             layers[name][position] = {"type": "held"}

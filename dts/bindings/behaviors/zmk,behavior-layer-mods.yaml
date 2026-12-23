@@ -11,3 +11,11 @@ properties:
     type: int
     required: true
     description: Modifier key held with the layer, for example <LC(LALT)>
+  partner:
+    type: int
+    description: |
+      Modifier key, for example <LCTRL>. When it is already held as the layer
+      starts, partner-modifiers are held too, until either key is released.
+  partner-modifiers:
+    type: int
+    description: Modifier key added by the partner, for example <LGUI>
