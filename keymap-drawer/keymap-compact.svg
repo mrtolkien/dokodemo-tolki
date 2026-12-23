@@ -449,7 +449,7 @@
 <text x="0" y="238" class="layer-destination navnum" text-anchor="middle" font-size="11.5">NAVNUM</text>
 <text x="92" y="238" class="layer-destination windows" text-anchor="middle" font-size="11.5">FENÊTRES</text>
 <text x="0" y="260" class="layer-hold-source fn-hold-line" text-anchor="middle" font-size="10.5"><tspan>2 POUCES INTÉRIEURS →</tspan><tspan dx="4" class="fn-destination">FN</tspan></text>
-<text x="0" y="280" class="legend-help" text-anchor="middle" font-size="10.5">fenêtres = ⌃⌥ + touche  ·  avec l’index : + ◆</text>
+<text x="0" y="280" class="legend-help" text-anchor="middle" font-size="10.5">fenêtres = ⌃⌥ + touche  ·  majeur ou index : + ◆</text>
 </g>
 </g>
 <g class="gaming-callout">

@@ -422,7 +422,7 @@ def mock_key(center_x: float, center_y: float) -> str:
 {svg_text(0, 238, "NAVNUM", "layer-destination navnum", size=11.5)}
 {svg_text(92, 238, "FENÊTRES", "layer-destination windows", size=11.5)}
 <text x="0" y="260" class="layer-hold-source fn-hold-line" text-anchor="middle" font-size="10.5"><tspan>2 POUCES INTÉRIEURS →</tspan><tspan dx="4" class="fn-destination">FN</tspan></text>
-{svg_text(0, 280, "fenêtres = ⌃⌥ + touche  ·  avec l’index : + ◆", "legend-help", size=10.5)}
+{svg_text(0, 280, "fenêtres = ⌃⌥ + touche  ·  majeur ou index : + ◆", "legend-help", size=10.5)}
 </g>
 </g>"""
 
