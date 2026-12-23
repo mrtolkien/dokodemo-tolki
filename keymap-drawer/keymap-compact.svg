@@ -186,8 +186,8 @@
 <g transform="translate(96 298) rotate(0)" class="key key-10">
 <rect x="-54" y="-54" width="108" height="108" rx="10"/>
 <text x="0" y="-14" class="base" text-anchor="middle" font-size="30">A</text>
-<rect x="-21" y="6" width="42" height="29" rx="14.5" class="hold-badge"/>
-<text x="0" y="21" class="base-hold" text-anchor="middle" font-size="19">⌥</text>
+<rect x="-21" y="6" width="42" height="29" rx="14.5" class="hold-badge window-hold"/>
+<use href="#window" x="-11" y="9.5" width="22" height="22" class="windows"/>
 <text x="-45" y="-37" class="symbols" text-anchor="start" font-size="22">{</text>
 <text x="45" y="-37" class="navnum" text-anchor="end" font-size="22.5">◆A</text>
 <text x="-45" y="43" class="fn" text-anchor="start" font-size="14.5">F5</text>
@@ -197,7 +197,7 @@
 <rect x="-54" y="-54" width="108" height="108" rx="10"/>
 <text x="0" y="-14" class="base" text-anchor="middle" font-size="30">S</text>
 <rect x="-21" y="6" width="42" height="29" rx="14.5" class="hold-badge"/>
-<text x="0" y="22.5" class="base-hold ctrl-hold" text-anchor="middle" font-size="19">⌃</text>
+<text x="0" y="21" class="base-hold" text-anchor="middle" font-size="19">⌥</text>
 <text x="-45" y="-37" class="symbols" text-anchor="start" font-size="22">(</text>
 <use href="#arrow-left" x="23" y="-48" width="22" height="22" class="navnum layer-icon"/>
 <text x="-45" y="43" class="fn" text-anchor="start" font-size="14.5">F6</text>
@@ -206,8 +206,8 @@
 <g transform="translate(312 214) rotate(0)" class="key key-12">
 <rect x="-54" y="-54" width="108" height="108" rx="10"/>
 <text x="0" y="-14" class="base" text-anchor="middle" font-size="30">E</text>
-<rect x="-21" y="6" width="42" height="29" rx="14.5" class="hold-badge window-hold"/>
-<use href="#window" x="-11" y="9.5" width="22" height="22" class="windows"/>
+<rect x="-21" y="6" width="42" height="29" rx="14.5" class="hold-badge"/>
+<text x="0" y="22.5" class="base-hold ctrl-hold" text-anchor="middle" font-size="19">⌃</text>
 <text x="-45" y="-37" class="symbols" text-anchor="start" font-size="22">)</text>
 <use href="#arrow-down" x="23" y="-48" width="22" height="22" class="navnum layer-icon"/>
 <text x="-45" y="43" class="fn" text-anchor="start" font-size="14.5">F7</text>
@@ -251,8 +251,8 @@
 <g transform="translate(1132 214) rotate(0)" class="key key-17">
 <rect x="-54" y="-54" width="108" height="108" rx="10"/>
 <text x="0" y="-14" class="base" text-anchor="middle" font-size="30">T</text>
-<rect x="-21" y="6" width="42" height="29" rx="14.5" class="hold-badge window-hold"/>
-<use href="#window" x="-11" y="9.5" width="22" height="22" class="windows"/>
+<rect x="-21" y="6" width="42" height="29" rx="14.5" class="hold-badge"/>
+<text x="0" y="22.5" class="base-hold ctrl-hold" text-anchor="middle" font-size="19">⌃</text>
 <text x="-45" y="-37" class="symbols" text-anchor="start" font-size="22">-</text>
 <text x="45" y="-37" class="navnum" text-anchor="end" font-size="22.5">5</text>
 <text x="-45" y="43" class="fn" text-anchor="start" font-size="18">♪×</text>
@@ -262,7 +262,7 @@
 <rect x="-54" y="-54" width="108" height="108" rx="10"/>
 <text x="0" y="-14" class="base" text-anchor="middle" font-size="30">I</text>
 <rect x="-21" y="6" width="42" height="29" rx="14.5" class="hold-badge"/>
-<text x="0" y="22.5" class="base-hold ctrl-hold" text-anchor="middle" font-size="19">⌃</text>
+<text x="0" y="21" class="base-hold" text-anchor="middle" font-size="19">⌥</text>
 <text x="-45" y="-37" class="symbols" text-anchor="start" font-size="22">/</text>
 <text x="45" y="-37" class="navnum" text-anchor="end" font-size="22.5">6</text>
 <text x="-45" y="43" class="fn" text-anchor="start" font-size="12.5">Lock</text>
@@ -271,8 +271,8 @@
 <g transform="translate(1348 298) rotate(0)" class="key key-19">
 <rect x="-54" y="-54" width="108" height="108" rx="10"/>
 <text x="0" y="-14" class="base" text-anchor="middle" font-size="30">U</text>
-<rect x="-21" y="6" width="42" height="29" rx="14.5" class="hold-badge"/>
-<text x="0" y="21" class="base-hold" text-anchor="middle" font-size="19">⌥</text>
+<rect x="-21" y="6" width="42" height="29" rx="14.5" class="hold-badge window-hold"/>
+<use href="#window" x="-11" y="9.5" width="22" height="22" class="windows"/>
 <text x="-45" y="-37" class="symbols" text-anchor="start" font-size="22">&quot;</text>
 <text x="45" y="-37" class="navnum" text-anchor="end" font-size="22.5">0</text>
 <text x="-45" y="43" class="fn" text-anchor="start" font-size="12.5">PrtSc</text>

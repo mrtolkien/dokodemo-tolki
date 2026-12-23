@@ -269,23 +269,23 @@ path.combo {
 <text x="0" y="0" class="key accent-output tap">Y</text>
 <text x="24" y="0" class="key accent-output right">û</text>
 </g>
-<g transform="translate(38, 142) rotate(-7.0)" class="key accent-output keypos-10">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output"/>
-<text x="0" y="0" class="key accent-output tap">A</text>
-<text x="0" y="24" class="key accent-output hold">⌥</text>
-<text x="24" y="0" class="key accent-output right">à</text>
+<g transform="translate(38, 142) rotate(-7.0)" class="key accent-output trigger-window keypos-10">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output trigger-window"/>
+<text x="0" y="0" class="key accent-output trigger-window tap">A</text>
+<use href="#window" xlink:href="#window" x="-6" y="12" height="12" width="12.0" class="key accent-output trigger-window hold glyph window"/>
+<text x="24" y="0" class="key accent-output trigger-window right">à</text>
 </g>
 <g transform="translate(107, 98) rotate(-3.0)" class="key accent-output keypos-11">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output"/>
 <text x="0" y="0" class="key accent-output tap">S</text>
-<text x="0" y="24" class="key accent-output hold">⌃</text>
+<text x="0" y="24" class="key accent-output hold">⌥</text>
 <text x="24" y="0" class="key accent-output right">é</text>
 </g>
-<g transform="translate(169, 81)" class="key accent-output trigger-window keypos-12">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output trigger-window"/>
-<text x="0" y="0" class="key accent-output trigger-window tap">E</text>
-<use href="#window" xlink:href="#window" x="-6" y="12" height="12" width="12.0" class="key accent-output trigger-window hold glyph window"/>
-<text x="24" y="0" class="key accent-output trigger-window right">è</text>
+<g transform="translate(169, 81)" class="key accent-output keypos-12">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output"/>
+<text x="0" y="0" class="key accent-output tap">E</text>
+<text x="0" y="24" class="key accent-output hold">⌃</text>
+<text x="24" y="0" class="key accent-output right">è</text>
 </g>
 <g transform="translate(229, 95)" class="key accent-output keypos-13">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output"/>
@@ -308,23 +308,23 @@ path.combo {
 <text x="0" y="24" class="key accent-output hold">◆</text>
 <text x="24" y="0" class="key accent-output right">)</text>
 </g>
-<g transform="translate(599, 81)" class="key accent-output trigger-window keypos-17">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output trigger-window"/>
-<text x="0" y="0" class="key accent-output trigger-window tap">T</text>
-<use href="#window" xlink:href="#window" x="-6" y="12" height="12" width="12.0" class="key accent-output trigger-window hold glyph window"/>
-<text x="24" y="0" class="key accent-output trigger-window right">î</text>
+<g transform="translate(599, 81)" class="key accent-output keypos-17">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output"/>
+<text x="0" y="0" class="key accent-output tap">T</text>
+<text x="0" y="24" class="key accent-output hold">⌃</text>
+<text x="24" y="0" class="key accent-output right">î</text>
 </g>
 <g transform="translate(661, 98) rotate(3.0)" class="key accent-output keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output"/>
 <text x="0" y="0" class="key accent-output tap">I</text>
-<text x="0" y="24" class="key accent-output hold">⌃</text>
+<text x="0" y="24" class="key accent-output hold">⌥</text>
 <text x="24" y="0" class="key accent-output right">ï</text>
 </g>
-<g transform="translate(731, 142) rotate(7.0)" class="key accent-output keypos-19">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output"/>
-<text x="0" y="0" class="key accent-output tap">U</text>
-<text x="0" y="24" class="key accent-output hold">⌥</text>
-<text x="24" y="0" class="key accent-output right">ù</text>
+<g transform="translate(731, 142) rotate(7.0)" class="key accent-output trigger-window keypos-19">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output trigger-window"/>
+<text x="0" y="0" class="key accent-output trigger-window tap">U</text>
+<use href="#window" xlink:href="#window" x="-6" y="12" height="12" width="12.0" class="key accent-output trigger-window hold glyph window"/>
+<text x="24" y="0" class="key accent-output trigger-window right">ù</text>
 </g>
 <g transform="translate(44, 195) rotate(-7.0)" class="key accent-output keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key accent-output"/>
@@ -484,16 +484,16 @@ path.combo {
 <text x="0" y="0" class="key tap">R</text>
 <text x="0" y="24" class="key hold">◆</text>
 </g>
-<g transform="translate(599, 81)" class="key held keypos-17">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key held"/>
+<g transform="translate(599, 81)" class="key keypos-17">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">T</text>
 </g>
 <g transform="translate(661, 98) rotate(3.0)" class="key keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">I</text>
 </g>
-<g transform="translate(731, 142) rotate(7.0)" class="key keypos-19">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">U</text>
+<g transform="translate(731, 142) rotate(7.0)" class="key held keypos-19">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key held"/>
 </g>
 <g transform="translate(44, 195) rotate(-7.0)" class="key keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -599,16 +599,16 @@ path.combo {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">Y</text>
 </g>
-<g transform="translate(38, 142) rotate(-7.0)" class="key keypos-10">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">A</text>
+<g transform="translate(38, 142) rotate(-7.0)" class="key held keypos-10">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key held"/>
 </g>
 <g transform="translate(107, 98) rotate(-3.0)" class="key keypos-11">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">S</text>
 </g>
-<g transform="translate(169, 81)" class="key held keypos-12">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key held"/>
+<g transform="translate(169, 81)" class="key keypos-12">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">E</text>
 </g>
 <g transform="translate(229, 95)" class="key keypos-13">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1062,17 +1062,17 @@ path.combo {
 <g transform="translate(599, 81)" class="key keypos-17">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">♪×</text>
-<text x="0" y="24" class="key hold">⇧</text>
+<text x="0" y="24" class="key hold">⌃</text>
 </g>
 <g transform="translate(661, 98) rotate(3.0)" class="key keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">Lock</text>
-<text x="0" y="24" class="key hold">⌃</text>
+<text x="0" y="24" class="key hold">⌥</text>
 </g>
 <g transform="translate(731, 142) rotate(7.0)" class="key keypos-19">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">Print</text>
-<text x="0" y="24" class="key hold">⌥</text>
+<text x="0" y="24" class="key hold">⇧</text>
 </g>
 <g transform="translate(44, 195) rotate(-7.0)" class="key keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1207,20 +1207,20 @@ path.combo {
 <text x="0" y="0" class="key tap">J</text>
 <text x="0" y="24" class="key hold">◆</text>
 </g>
-<g transform="translate(599, 81)" class="key trigger-window keypos-17">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trigger-window"/>
-<text x="0" y="0" class="key trigger-window tap">K</text>
-<use href="#window" xlink:href="#window" x="-6" y="12" height="12" width="12.0" class="key trigger-window hold glyph window"/>
+<g transform="translate(599, 81)" class="key keypos-17">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">K</text>
+<text x="0" y="24" class="key hold">⌃</text>
 </g>
 <g transform="translate(661, 98) rotate(3.0)" class="key keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">L</text>
-<text x="0" y="24" class="key hold">⌃</text>
-</g>
-<g transform="translate(731, 142) rotate(7.0)" class="key keypos-19">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">;</text>
 <text x="0" y="24" class="key hold">⌥</text>
+</g>
+<g transform="translate(731, 142) rotate(7.0)" class="key trigger-window keypos-19">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trigger-window"/>
+<text x="0" y="0" class="key trigger-window tap">;</text>
+<use href="#window" xlink:href="#window" x="-6" y="12" height="12" width="12.0" class="key trigger-window hold glyph window"/>
 </g>
 <g transform="translate(44, 195) rotate(-7.0)" class="key keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>

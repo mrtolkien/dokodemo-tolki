@@ -48,7 +48,7 @@ def format_yaml(path: Path) -> None:
         nav_num[5] = {"t": "⌖", "h": "lock", "type": "trigger-nav nav-lock"}
 
     # The parser does not know that &win holds a layer, so mark its key here.
-    for name, position in (("Windows", 17), ("Summon", 12)):
+    for name, position in (("Windows", 19), ("Summon", 10)):
         if name in layers:
             layers[name][position] = {"type": "held"}
 
